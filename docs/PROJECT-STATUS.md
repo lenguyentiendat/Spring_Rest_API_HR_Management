@@ -1,6 +1,6 @@
 # Project Status
 
-> Last updated: 2026-04-13 | By: Codex | Session: #1
+> Last updated: 2026-04-13 | By: Codex | Session: #2
 >
 > AI: update this file at the end of every session when asked.
 > Follow this exact format. Keep it concise — under 80 lines.
@@ -17,9 +17,14 @@
 - ✅ Unit test: `PermissionServiceImplTest` (11 test cases, pass)
 - ✅ Integration test scaffold: `PermissionControllerTest` (+ `@ActiveProfiles("test")`)
 - ✅ Module context doc: `feature/permission/CONTEXT.md`
+- ✅ Company CRUD module (`/api/v1/companies`) with:
+- ✅ Entity + Repository + DTO records + Service interface/impl + Controller
+- ✅ Unit test: `CompanyServiceImplTest` (11 test cases)
+- ✅ Integration test: `CompanyControllerTest` (+ `@ActiveProfiles("test")`)
+- ✅ Module context doc: `feature/company/CONTEXT.md`
 
 ## In Progress
-- Company CRUD + test
+- Role CRUD + Permission mapping
 
 ## Deferred Issues
 _None._
@@ -28,10 +33,9 @@ _None._
 - Integration test requires running MySQL test database (`hr_management`) according to `application-test.yml`.
 
 ## Next Tasks
-1. **[P1]** Company CRUD + unit test + integration test + CONTEXT.md
-2. **[P2]** Role CRUD + Permission mapping
-3. **[P3]** User CRUD theo dependency Role + Company
-4. **[P4]** Hoàn thiện auth flow (register, me, refresh, logout)
+1. **[P1]** Role CRUD + Permission mapping
+2. **[P2]** User CRUD theo dependency Role + Company
+3. **[P3]** Hoàn thiện auth flow (register, me, refresh, logout)
 
 ## Milestones
 
@@ -44,7 +48,7 @@ _None._
 
 ### Phase 1 — Independent Entities
 - [x] Permission CRUD + unit test + integration test + CONTEXT.md
-- [ ] Company CRUD + unit test + integration test + CONTEXT.md
+- [x] Company CRUD + unit test + integration test + CONTEXT.md
 
 ### Phase 2 — Role (depends on Permission)
 - [ ] Role CRUD + ManyToMany Permission + test + CONTEXT.md

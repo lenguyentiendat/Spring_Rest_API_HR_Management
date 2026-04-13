@@ -399,6 +399,8 @@ Delete a user. Also revokes all their refresh tokens.
 
 ## 3. Companies
 
+Base path implemented: `/api/v1/companies`
+
 ### GET /companies 🔒
 
 List all companies with pagination.
@@ -490,6 +492,7 @@ List all companies with pagination.
 | Status | When |
 |--------|------|
 | 400 | Validation failed (blank name) |
+| 409 | Duplicate company name |
 
 ---
 
@@ -513,6 +516,7 @@ List all companies with pagination.
 |--------|------|
 | 400 | Validation failed |
 | 404 | Company not found |
+| 409 | Duplicate company name |
 
 ---
 

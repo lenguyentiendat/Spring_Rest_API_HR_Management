@@ -2,7 +2,7 @@ package vn.hoidanit.springrestwithai.feature.permission.dto;
 
 import vn.hoidanit.springrestwithai.feature.permission.Permission;
 
-import java.time.Instant;
+import java.time.LocalDateTime;
 
 public record PermissionResponse(
         Long id,
@@ -10,8 +10,8 @@ public record PermissionResponse(
         String apiPath,
         String method,
         String module,
-        Instant createdAt,
-        Instant updatedAt
+        LocalDateTime createdAt,
+        LocalDateTime updatedAt
 ) {
     public static PermissionResponse fromEntity(Permission permission) {
         return new PermissionResponse(

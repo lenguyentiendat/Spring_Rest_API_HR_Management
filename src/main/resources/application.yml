@@ -2,7 +2,7 @@ spring:
   application:
     name: hoidanit-spring-rest-with-ai
   datasource:
-    url: jdbc:mysql://localhost:3306/hr_management?allowPublicKeyRetrieval=true&useSSL=false
+    url: jdbc:mysql://localhost:3307/hr_management?allowPublicKeyRetrieval=true&useSSL=false&connectionTimeZone=Asia/Bangkok&forceConnectionTimeZoneToSession=true
     username: root
     password: 123456
     driver-class-name: com.mysql.cj.jdbc.Driver
@@ -10,6 +10,12 @@ spring:
     hibernate:
       ddl-auto: update
     show-sql: true
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: Asia/Bangkok
+  jackson:
+    time-zone: Asia/Bangkok
 
 jwt:
   secret: hoidanitjwtsecretkeyHS256hoidanitjwtsecretkeyHS256hoidanitjwt
